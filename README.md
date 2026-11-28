@@ -4,7 +4,7 @@ A graveyard action game. Dig graves, collect their treasure, defeat the Brute, a
 
 ## Play
 
-The browser release will be linked here after verification. No installation or account is required.
+[Play GraveRobber](https://e-venom.github.io/GraveRobber-Play/). No installation or account is required.
 
 ## Controls
 
