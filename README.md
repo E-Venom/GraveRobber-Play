@@ -19,8 +19,10 @@ A graveyard action game. Dig graves, collect their treasure, defeat the Brute, a
 | Hold F, then release | Powered shovel spin |
 | Hold Space, then release | Powered rifle shot |
 | Enter | Game menu |
+| F8 | Boss test: dig the final nearby grave and collect its chest |
+| F9 | Fill the soul boiler for a power attack |
 
-15 enemy kills charge one power attack. You can move while holding an attack.
+15 enemy kills charge one power attack. You can move while holding an attack and during the powered shovel spin.
 
 This course build contains the Level 1 loop. Victory returns to the Main Menu.
 
