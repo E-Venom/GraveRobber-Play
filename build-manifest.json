@@ -1,38 +1,46 @@
 {
-  "data_bytes": 252844874,
-  "data_sha256": "e664da33c7d0e011c71d662654c96db44a4013514a0eb3ad2b685893ba3bc503",
+  "data_bytes": 304607484,
+  "data_sha256": "bce2f5b447eda9aa75b01018dbdbf25748cfb1b208f3b37980d3f37f86b0d808",
   "chunks": [
     {
-      "url": "Build/data-041a1a4290d1862ce590.part",
+      "url": "Build/data-6d94d40ec6cdd1e40b63.part",
       "bytes": 33554432
     },
     {
-      "url": "Build/data-0b5e7fc7d60c26e44ae9.part",
+      "url": "Build/data-d949b6d05dee7af9e39c.part",
       "bytes": 33554432
     },
     {
-      "url": "Build/data-255dacd283b247871e48.part",
+      "url": "Build/data-3572be8d77f35c164c7c.part",
       "bytes": 33554432
     },
     {
-      "url": "Build/data-7f24d9186fb8056bf82b.part",
+      "url": "Build/data-b2c8191fdb9de1f6358f.part",
       "bytes": 33554432
     },
     {
-      "url": "Build/data-1f2014760a6f1e6743ee.part",
+      "url": "Build/data-a73908e46cf433f7f4f7.part",
       "bytes": 33554432
     },
     {
-      "url": "Build/data-9ad16402d7fd8746dde3.part",
+      "url": "Build/data-d8a669ee7a5cb913e5cb.part",
       "bytes": 33554432
     },
     {
-      "url": "Build/data-63a38e48666f9ea98c44.part",
+      "url": "Build/data-4f5c220a72fc043ec30a.part",
       "bytes": 33554432
     },
     {
-      "url": "Build/data-b0a45a685cdfc59178cc.part",
-      "bytes": 17963850
+      "url": "Build/data-dfc29b67ff909cd0d7d2.part",
+      "bytes": 33554432
+    },
+    {
+      "url": "Build/data-821006969d0f0ff20512.part",
+      "bytes": 33554432
+    },
+    {
+      "url": "Build/data-a59ce2c8da4230c12b52.part",
+      "bytes": 2617596
     }
   ],
   "note": "Unmodified Unity gzip data split into 32MiB transport chunks to meet GitHub per-file limits. Browser reassembles identical bytes before Unity decompression."
