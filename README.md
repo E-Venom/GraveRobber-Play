@@ -6,6 +6,8 @@ A graveyard action game. Dig graves, collect their treasure, defeat the Brute, a
 
 [Play GraveRobber](https://e-venom.github.io/GraveRobber-Play/). No installation or account is required.
 
+The game opens with the Unity splash, followed by HOTBOX GAMES and Presents. Let the intro finish, or press Space/Escape to skip it. If your browser asks, click or tap to start the intro audio.
+
 ## Controls
 
 | Key | Action |
